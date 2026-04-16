@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Авитолог Зухра Латыпова | Продвижение на Авито — рост заявок в 3 раза за 7 дней</title>
+<meta name="description" content="Профессиональный авитолог Зухра Латыпова. Продвижение на Авито под ключ: настройка, ведение, аудит. Рост заявок от ×4 за первый месяц. Заберите своих клиентов у конкурентов!">
+<meta name="keywords" content="авитолог, продвижение на авито, авито под ключ, авитолог Зухра Латыпова, авито настройка, реклама авито">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#080810;--bg2:#0e0e1a;--bg3:#13131f;--surface:#1a1a2e;
+  --red:#ff2d4a;--red2:#cc1f36;--red-glow:rgba(255,45,74,0.18);--red-dim:rgba(255,45,74,0.08);
+  --text:#f0eef8;--text2:#9896b0;--text3:#5a5870;
+  --border:rgba(255,255,255,0.07);--border2:rgba(255,45,74,0.25);
+  --ff:'Unbounded',sans-serif;--fb:'Manrope',sans-serif;--r:8px;
+}
+html{scroll-behavior:smooth;-webkit-tap-highlight-color:transparent}
+body{font-family:var(--fb);background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.6}
+nav{position:fixed;top:0;width:100%;z-index:100;padding:14px 0;background:rgba(8,8,16,0.9);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
+.nav-inner{max-width:1140px;margin:auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.nav-logo{font-family:var(--ff);font-size:15px;font-weight:700;color:var(--text);letter-spacing:.04em;white-space:nowrap}
+.nav-logo span{color:var(--red)}
+.nav-links{display:flex;align-items:center;gap:24px}
+.nav-links a{font-size:13px;color:var(--text2);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--text)}
+.nav-cta{background:var(--red);color:#fff;border:none;padding:10px 20px;border-radius:var(--r);font-family:var(--fb);font-size:13px;font-weight:600;cursor:pointer;text-decoration:none;white-space:nowrap;transition:all .2s;flex-shrink:0}
+.nav-cta:hover{background:var(--red2)}
+.hero{min-height:100svh;padding:100px 20px 60px;position:relative;overflow:hidden;display:flex;align-items:center}
+.blob{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none}
+.blob1{width:500px;height:500px;background:rgba(255,45,74,0.12);top:-100px;right:-50px}
+.blob2{width:300px;height:300px;background:rgba(100,60,200,0.08);bottom:50px;left:-80px}
+.hero-inner{max-width:1140px;margin:auto;width:100%;display:grid;grid-template-columns:1.1fr 0.9fr;gap:60px;align-items:flex-end}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:var(--red-dim);border:1px solid var(--border2);color:var(--red);font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:7px 16px;border-radius:100px;margin-bottom:28px}
+.htdot{width:6px;height:6px;border-radius:50%;background:var(--red);animation:blink 1.8s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+h1{font-family:var(--ff);font-size:clamp(30px,5.5vw,64px);font-weight:900;color:var(--text);line-height:1.05;letter-spacing:-.02em;margin-bottom:24px}
+h1 .acc{color:transparent;-webkit-text-stroke:1.5px var(--red);display:block}
+.hero-desc{font-size:clamp(14px,2vw,17px);color:var(--text2);line-height:1.75;margin-bottom:36px;max-width:520px}
+.hero-desc strong{color:var(--text);font-weight:600}
+.hero-btns{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.btn-red{background:var(--red);color:#fff;border:none;padding:16px 32px;border-radius:var(--r);font-family:var(--fb);font-size:15px;font-weight:600;cursor:pointer;text-decoration:none;transition:all .2s;display:inline-block}
+.btn-red:hover{background:var(--red2);transform:translateY(-2px);box-shadow:0 16px 40px rgba(255,45,74,0.3)}
+.hero-hint{font-size:13px;color:var(--text3)}
+.hero-hint strong{color:var(--red)}
+.hero-photo-col{position:relative;display:flex;justify-content:center;align-items:flex-end}
+.hpframe{position:relative;width:min(400px,100%);display:flex;align-items:flex-end}
+.hpframe::before{display:none}
+.hphoto-wrap{
+  position:relative;
+  width:100%;
+  /* CSS background removal: multiply blend removes the grey studio bg */
+  isolation:isolate;
+}
+.hphoto{
+  position:relative;z-index:1;
+  width:100%;display:block;
+  object-fit:contain;object-position:bottom center;
+  /* multiply blend mode makes white/grey bg transparent on dark bg */
+  mix-blend-mode:luminosity;
+  filter:contrast(1.08) saturate(1.15) brightness(1.05);
+  /* fade bottom into page */
+  -webkit-mask-image:linear-gradient(to bottom,black 55%,transparent 100%);
+  mask-image:linear-gradient(to bottom,black 55%,transparent 100%);
+  max-height:580px;
+}
+.hphoto-glow{
+  position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);
+  width:70%;height:80px;
+  background:radial-gradient(ellipse,rgba(255,45,74,0.25) 0%,transparent 70%);
+  z-index:0;pointer-events:none
+}
+.hphoto-shadow{
+  position:absolute;inset:0;z-index:2;pointer-events:none;
+  background:radial-gradient(ellipse at 50% 0%,transparent 50%,rgba(8,8,16,0.18) 100%);
+}
+.hfc{position:absolute;z-index:10;background:rgba(14,14,26,0.92);border:1px solid var(--border2);backdrop-filter:blur(12px);border-radius:10px;padding:14px 18px}
+.hfc1{bottom:100px;left:-20px}.hfc2{top:80px;right:-20px}
+.hfc-num{font-family:var(--ff);font-size:26px;font-weight:700;color:var(--red);line-height:1}
+.hfc-lbl{font-size:11px;color:var(--text2);margin-top:4px;white-space:nowrap}
+.trust{padding:24px 20px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--bg2)}
+.trust-inner{max-width:1140px;margin:auto;display:flex;align-items:center;justify-content:center;gap:clamp(14px,3vw,48px);flex-wrap:wrap}
+.ti{font-size:13px;color:var(--text3);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.ti strong{color:var(--text2);font-weight:500}
+section{padding:clamp(60px,8vw,100px) 20px}
+.container{max-width:1140px;margin:auto;width:100%}
+.sl{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+h2{font-family:var(--ff);font-size:clamp(24px,4vw,46px);font-weight:700;color:var(--text);line-height:1.1;letter-spacing:-.02em;margin-bottom:16px}
+.ss{font-size:clamp(14px,1.8vw,17px);color:var(--text2);line-height:1.75;max-width:560px}
+.pain-bg{background:var(--bg2)}
+.pain-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,70px);align-items:start}
+.pain-list{display:flex;flex-direction:column;gap:10px;margin:24px 0}
+.pi{display:flex;align-items:flex-start;gap:12px;padding:14px 18px;background:var(--bg3);border:1px solid var(--border);border-left:3px solid var(--red);border-radius:0 var(--r) var(--r) 0}
+.pix{width:20px;height:20px;border-radius:50%;background:var(--red-dim);border:1px solid var(--border2);display:flex;align-items:center;justify-content:center;color:var(--red);font-size:10px;font-weight:700;flex-shrink:0;margin-top:1px}
+.pit{font-size:14px;color:var(--text2);line-height:1.5}
+.resolve{background:var(--surface);border:1px solid var(--border2);border-radius:12px;padding:26px}
+.resolve h3{font-family:var(--ff);font-size:18px;color:var(--text);margin-bottom:10px;font-weight:700}
+.resolve p{font-size:14px;color:var(--text2);line-height:1.7}
+.resolve strong{color:var(--red)}
+.chart-card{background:var(--bg3);border:1px solid var(--border);border-radius:12px;padding:22px;margin-top:16px}
+.ch-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.ch-title{font-size:13px;color:var(--text3);font-weight:500}
+.ch-badge{font-size:11px;color:var(--red);background:var(--red-dim);border:1px solid var(--border2);padding:4px 10px;border-radius:100px}
+.bars{display:flex;align-items:flex-end;gap:8px;height:130px;margin-bottom:10px}
+.bg2{flex:1;display:flex;flex-direction:column;align-items:center;gap:5px;height:100%}
+.bv{font-size:12px;font-weight:600;color:var(--text2)}
+.bf{width:100%;border-radius:3px 3px 0 0}
+.bl{font-size:11px;color:var(--text3);text-align:center}
+.bar-before{background:rgba(90,88,112,0.4);height:20%}
+.bar-after{background:var(--red);height:100%;box-shadow:0 0 18px rgba(255,45,74,0.35)}
+.ch-note{font-size:13px;color:var(--text3);line-height:1.6}
+.ch-note b{color:var(--red)}
+.about-grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(28px,5vw,60px);align-items:start}
+.aph-wrap{width:min(280px,100%)}
+.aph-clip{position:relative;border-radius:12px;overflow:hidden}
+.aph-clip::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,transparent 60%,var(--bg2));pointer-events:none}
+.aph{width:100%;display:block;border-radius:12px}
+.atag-wrap{position:absolute;bottom:0;left:0;right:0;padding:14px;z-index:1;display:flex;gap:8px;justify-content:center}
+.atag{font-size:11px;font-weight:600;background:rgba(255,45,74,0.2);border:1px solid var(--border2);color:var(--red);padding:5px 12px;border-radius:100px}
+.atext p{font-size:15px;color:var(--text2);line-height:1.8;margin-bottom:14px}
+.atext strong{color:var(--text);font-weight:600}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.mbox{background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:18px 14px;text-align:center;transition:border-color .2s}
+.mbox:hover{border-color:var(--border2)}
+.mn{font-family:var(--ff);font-size:28px;font-weight:700;color:var(--red);line-height:1}
+.mt{font-size:12px;color:var(--text3);margin-top:5px;line-height:1.4}
+.svc-bg{background:var(--bg2)}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:36px}
+.scard{background:var(--bg3);border:1px solid var(--border);border-radius:12px;padding:26px;transition:all .25s;position:relative;overflow:hidden}
+.scard::before{content:'';position:absolute;top:0;left:0;width:100%;height:3px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.scard:hover{border-color:var(--border2);transform:translateY(-3px)}
+.scard:hover::before{transform:scaleX(1)}
+.sn{font-family:var(--ff);font-size:34px;font-weight:900;color:var(--red);opacity:.2;line-height:1;margin-bottom:10px}
+.st{font-size:16px;font-weight:600;color:var(--text);margin-bottom:7px}
+.sd{font-size:14px;color:var(--text2);line-height:1.65}
+.cases-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px}
+.ccard{background:var(--bg3);border:1px solid var(--border);border-radius:12px;padding:22px;transition:border-color .2s}
+.ccard:hover{border-color:var(--border2)}
+.cniche{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:16px}
+.ba-row{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.ba-lbl{font-size:11px;color:var(--text3);min-width:32px}
+.ba-track{flex:1;height:24px;background:rgba(255,255,255,0.04);border-radius:4px;overflow:hidden}
+.ba-fill{height:100%;border-radius:4px;display:flex;align-items:center;padding:0 8px;font-size:11px;font-weight:600}
+.ba-old{background:rgba(90,88,112,0.3);color:var(--text3)}
+.ba-new{background:var(--red);color:#fff;box-shadow:0 0 10px rgba(255,45,74,0.3)}
+.cresult{margin-top:14px;padding-top:14px;border-top:1px solid var(--border);font-size:13px;color:var(--text2);line-height:1.6}
+.cresult strong{color:var(--text);font-weight:600}
+.cmp-bg{background:var(--bg2)}
+.cmp-wrap{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:36px}
+.cmpcard{background:var(--bg3);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.cmph{padding:13px 20px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.cmph.bad{color:var(--text3);border-bottom:1px solid var(--border)}
+.cmph.good{background:var(--red);color:#fff}
+.cmprow{display:flex;justify-content:space-between;align-items:center;padding:11px 20px;border-bottom:1px solid var(--border)}
+.cmprow:last-child{border-bottom:none}
+.cmprl{font-size:13px;color:var(--text3)}
+.cmprv{font-size:13px;font-weight:600}
+.cmprv.bad{color:#7a7090}
+.cmprv.good{color:#4cd98a}
+.how-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,80px);align-items:start}
+.tl{display:flex;flex-direction:column;gap:0}
+.tli{display:grid;grid-template-columns:46px 1fr;gap:18px;position:relative}
+.tli:not(:last-child)::after{content:'';position:absolute;left:22px;top:48px;width:2px;height:calc(100% - 16px);background:linear-gradient(to bottom,var(--red),transparent)}
+.tlnum{width:44px;height:44px;border-radius:50%;background:var(--red-dim);border:1px solid var(--border2);display:flex;align-items:center;justify-content:center;font-family:var(--ff);font-size:15px;font-weight:700;color:var(--red);flex-shrink:0;z-index:1}
+.tlb{padding:4px 0 32px}
+.tlt{font-size:15px;font-weight:600;color:var(--text);margin-bottom:5px}
+.tld{font-size:14px;color:var(--text2);line-height:1.65}
+.rev-bg{background:var(--bg2)}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px}
+.rcard{background:var(--bg3);border:1px solid var(--border);border-radius:12px;padding:22px;transition:border-color .2s}
+.rcard:hover{border-color:var(--border2)}
+.rstars{color:#f5c518;font-size:14px;letter-spacing:2px;margin-bottom:12px}
+.rtext{font-size:14px;color:var(--text2);line-height:1.75;margin-bottom:18px;font-style:italic}
+.rauth{display:flex;align-items:center;gap:10px}
+.rav{width:40px;height:40px;border-radius:50%;background:var(--red-dim);border:1px solid var(--border2);display:flex;align-items:center;justify-content:center;font-family:var(--ff);font-size:12px;font-weight:700;color:var(--red);flex-shrink:0}
+.rname{font-size:14px;font-weight:600;color:var(--text)}
+.rniche{font-size:12px;color:var(--text3);margin-top:1px}
+.rgrowth{font-size:12px;font-weight:600;color:#4cd98a;margin-top:2px}
+.faq-list{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.faq-wrap{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(28px,5vw,80px);align-items:start}
+.fitem{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;transition:border-color .2s}
+.fitem.open{border-color:var(--border2)}
+.fq{padding:16px 18px;font-size:14px;font-weight:500;color:var(--text);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;-webkit-user-select:none;user-select:none}
+.fi{width:24px;height:24px;border-radius:50%;border:1px solid var(--border);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:15px;color:var(--text2);transition:transform .25s,border-color .2s}
+.fitem.open .fi{transform:rotate(45deg);border-color:var(--red);color:var(--red)}
+.fa{max-height:0;overflow:hidden;font-size:14px;color:var(--text2);line-height:1.7;transition:max-height .35s ease,padding .3s}
+.fitem.open .fa{max-height:300px;padding:0 18px 16px}
+.cta-bg{background:var(--bg2)}
+.cta-inner{max-width:700px;margin:auto;text-align:center}
+.slots-pill{display:inline-flex;align-items:center;gap:8px;background:var(--red-dim);border:1px solid var(--border2);color:var(--red);font-size:13px;font-weight:500;padding:8px 18px;border-radius:100px;margin-bottom:18px}
+.sdot{width:8px;height:8px;border-radius:50%;background:var(--red);animation:blink 1.5s infinite}
+.cta-bg h2{color:var(--text);margin-bottom:10px}
+.ctasub{font-size:16px;color:var(--text2);margin-bottom:32px;line-height:1.7}
+.ctasub strong{color:var(--text)}
+.form-wrap{background:var(--bg3);border:1px solid var(--border);border-radius:16px;padding:clamp(22px,5vw,38px);text-align:left}
+.fg2{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.fg{display:flex;flex-direction:column;gap:5px}
+.fg.full{grid-column:1/-1}
+label{font-size:11px;font-weight:600;color:var(--text2);letter-spacing:.04em;text-transform:uppercase}
+input,textarea{font-family:var(--fb);font-size:15px;padding:12px 15px;background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);color:var(--text);outline:none;transition:border-color .2s;width:100%}
+input::placeholder,textarea::placeholder{color:var(--text3)}
+input:focus,textarea:focus{border-color:var(--border2)}
+textarea{resize:vertical;min-height:75px}
+.bsub{width:100%;background:var(--red);color:#fff;border:none;padding:16px;border-radius:var(--r);font-family:var(--ff);font-size:13px;font-weight:700;cursor:pointer;letter-spacing:.04em;transition:all .2s;margin-top:5px}
+.bsub:hover{background:var(--red2);transform:translateY(-2px);box-shadow:0 12px 32px rgba(255,45,74,0.3)}
+.bsub:disabled{opacity:.6;transform:none;cursor:not-allowed}
+.fnote{font-size:11px;color:var(--text3);text-align:center;margin-top:9px;line-height:1.5}
+.sbox{display:none;background:rgba(76,217,138,0.08);border:1px solid rgba(76,217,138,0.25);color:#4cd98a;padding:18px 22px;border-radius:var(--r);text-align:center;font-size:15px;line-height:1.6;margin-top:14px}
+.sbox.show{display:block}
+.clinks{display:flex;justify-content:center;gap:clamp(14px,4vw,36px);margin-top:26px;flex-wrap:wrap}
+.clink{display:flex;align-items:center;gap:9px;font-size:14px;color:var(--text2);text-decoration:none;transition:color .2s}
+.clink:hover{color:var(--text)}
+.ci{width:34px;height:34px;border-radius:50%;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:14px}
+footer{background:var(--bg);border-top:1px solid var(--border);padding:26px 20px;text-align:center;font-size:13px;color:var(--text3)}
+footer a{color:var(--text3);text-decoration:none;transition:color .2s}
+footer a:hover{color:var(--text2)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ─ MOBILE ─ */
+@media(max-width:900px){
+  .nav-links{display:none}
+  .hero-inner{grid-template-columns:1fr;gap:36px}
+  .hero-photo-col{order:-1}
+  .hpframe{width:min(280px,75vw);margin:auto}
+  .hfc1{left:-8px;bottom:80px}
+  .hfc2{right:-8px;top:28px}
+  .hfc-num{font-size:20px}
+  .pain-grid{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .aph-wrap{width:min(240px,60vw);margin:auto}
+  .metrics{grid-template-columns:repeat(3,1fr)}
+  .svc-grid{grid-template-columns:1fr}
+  .cases-grid{grid-template-columns:1fr}
+  .cmp-wrap{grid-template-columns:1fr}
+  .how-grid{grid-template-columns:1fr}
+  .rev-grid{grid-template-columns:1fr 1fr}
+  .faq-wrap{grid-template-columns:1fr}
+  .fg2{grid-template-columns:1fr}
+}
+@media(max-width:520px){
+  .hfc1,.hfc2{display:none}
+  h1{font-size:28px}
+  h2{font-size:22px}
+  .metrics{grid-template-columns:1fr 1fr}
+  .mbox:last-child{grid-column:1/-1}
+  .rev-grid{grid-template-columns:1fr}
+  .trust-inner{gap:12px}
+  .ti{font-size:11px}
+  .btn-red{width:100%;text-align:center;padding:15px 20px}
+  .bsub{font-size:12px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">ЗУХРА<span>.</span>АВИТО</div>
+    <div class="nav-links">
+      <a href="#about">Обо мне</a>
+      <a href="#cases">Кейсы</a>
+      <a href="#reviews">Отзывы</a>
+    </div>
+    <a href="#contact" class="nav-cta">Бесплатный аудит</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="hero-inner container">
+    <div>
+      <div class="hero-tag"><span class="htdot"></span>Принимаю заявки · осталось 2 места</div>
+      <h1><span>Выжимаю</span><span class="acc">максимум</span><span>из Avito</span></h1>
+      <p class="hero-desc">Горячие клиенты за <strong>3–7 дней</strong> без слива бюджета. Пока вы думаете — конкуренты забирают ваш трафик. Я настраиваю систему, которая генерирует лиды <strong>даже пока вы спите</strong>.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-red">Получить бесплатный разбор →</a>
+        <span class="hero-hint">Осталось <strong>2 слота</strong> на этой неделе</span>
+      </div>
+    </div>
+    <div class="hero-photo-col">
+      <div class="hpframe">
+        <div class="hphoto-wrap">
+          <img src="Gemini_Generated_Image_ikwwv0ikwwv0ikww.png" alt="Авитолог Зухра Латыпова" class="hphoto">
+          <div class="hphoto-shadow"></div>
+          <div class="hphoto-glow"></div>
+          <div class="hfc hfc1"><div class="hfc-num">×4</div><div class="hfc-lbl">Рост заявок<br>в первый месяц</div></div>
+          <div class="hfc hfc2"><div class="hfc-num">300%+</div><div class="hfc-lbl">Средний ROI<br>клиентов</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="trust-inner">
+    <div class="ti">⚡ <strong>Топ-3 Авито</strong> за 2 недели</div>
+    <div class="ti">🔒 <strong>0</strong> блокировок</div>
+    <div class="ti">📊 <strong>−70%</strong> цена заявки</div>
+    <div class="ti">📈 <strong>50+</strong> клиентов</div>
+    <div class="ti">🏆 <strong>Топ-1%</strong> авитологов РФ</div>
+  </div>
+</div>
+
+<section class="pain-bg">
+  <div class="container reveal">
+    <div class="pain-grid">
+      <div>
+        <div class="sl">Узнаёте себя?</div>
+        <h2>Почему Авито не приносит клиентов</h2>
+        <div class="pain-list">
+          <div class="pi"><div class="pix">✕</div><div class="pit">Заявок нет, а те кто пишет — просят скидку и уходят</div></div>
+          <div class="pi"><div class="pix">✕</div><div class="pit">Рекламный бюджет тает — результата ноль</div></div>
+          <div class="pi"><div class="pix">✕</div><div class="pit">Объявления блокируют — нервы и время на нуле</div></div>
+          <div class="pi"><div class="pix">✕</div><div class="pit">Конкуренты с кривыми фото стоят выше вас в выдаче</div></div>
+        </div>
+        <div class="resolve">
+          <h3>Вам нужна Зухра.</h3>
+          <p>Я не просто публикую объявления. Я использую <strong>метод точечного захвата</strong> — нахожу горячую аудиторию, бью в её боли и забираю весь целевой трафик в вашей нише.</p>
+        </div>
+      </div>
+      <div>
+        <div class="chart-card">
+          <div class="ch-head"><span class="ch-title">Заявки в месяц · ремонт квартир</span><span class="ch-badge">+867%</span></div>
+          <div class="bars">
+            <div class="bg2"><span class="bv" style="color:var(--text3)">15</span><div class="bf bar-before"></div><span class="bl">До</span></div>
+            <div class="bg2"><span class="bv">145</span><div class="bf bar-after"></div><span class="bl">После</span></div>
+          </div>
+          <div class="ch-note">Цена заявки: с 1 200₽ до <b>280₽</b> (−77%) · 3 недели</div>
+        </div>
+        <div class="chart-card">
+          <div class="ch-head"><span class="ch-title">Заявки в месяц · грузоперевозки</span><span class="ch-badge">×12</span></div>
+          <div class="bars">
+            <div class="bg2"><span class="bv" style="color:var(--text3)">8</span><div class="bf bar-before" style="height:8%"></div><span class="bl">До</span></div>
+            <div class="bg2"><span class="bv">96</span><div class="bf bar-after"></div><span class="bl">После</span></div>
+          </div>
+          <div class="ch-note">Выручка <b>×4</b> при тех же расходах · Топ-3 Москвы за 2 недели</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container reveal">
+    <div class="about-grid">
+      <div class="aph-wrap">
+        <div class="aph-clip">
+          <img src="Gemini_Generated_Image_ikwwv0ikwwv0ikww.png" alt="Зухра Латыпова — авитолог" class="aph">
+          <div class="atag-wrap"><span class="atag">Авитолог</span><span class="atag">Топ-1%</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="sl">Обо мне</div>
+        <h2>Ваш личный снайпер на Авито</h2>
+        <div class="atext">
+          <p>Меня зовут <strong>Зухра Латыпова</strong>. Я знаю алгоритмы Авито лучше большинства её разработчиков. За моими плечами — десятки выведенных в топ ниш и сотни клиентов по всей России.</p>
+          <p>Работаю только с теми, кому готова гарантировать результат. Беру <strong>не больше 5 проектов в месяц</strong> — чтобы каждый бизнес получил максимальное погружение.</p>
+          <p>Мой метод — не массовый постинг, а <strong>хирургическая точность</strong>: анализ конкурентов, SEO-оптимизация, поведенческие факторы и непрерывное масштабирование работающих связок.</p>
+        </div>
+        <div class="metrics">
+          <div class="mbox"><div class="mn">300%+</div><div class="mt">Средний ROI клиентов</div></div>
+          <div class="mbox"><div class="mn">×4</div><div class="mt">Рост заявок за месяц</div></div>
+          <div class="mbox"><div class="mn">0</div><div class="mt">Заблокированных аккаунтов</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="svc-bg">
+  <div class="container reveal">
+    <div class="sl">Услуги</div>
+    <h2>Как мы заберём рынок</h2>
+    <p class="ss">Выбирайте формат — от полного ведения до разового аудита</p>
+    <div class="svc-grid">
+      <div class="scard"><div class="sn">01</div><div class="st">Авито под ключ (Доминация)</div><div class="sd">От глубокого анализа ниши до общения с клиентами. Вы получаете только готовые лиды — полный цикл ведения аккаунта и рекламных кампаний.</div></div>
+      <div class="scard"><div class="sn">02</div><div class="st">Снайперская настройка</div><div class="sd">SEO-оптимизация текстов, обход алгоритмов пессимизации, правильная работа с поведенческими факторами. Ваши объявления — выше конкурентов.</div></div>
+      <div class="scard"><div class="sn">03</div><div class="st">Аудит-рентген</div><div class="sd">Найду дыры, куда прямо сейчас утекают ваши деньги, и дам пошаговый план по восстановлению аккаунта и кратному росту заявок.</div></div>
+      <div class="scard"><div class="sn">04</div><div class="st">Обучение и консалтинг</div><div class="sd">Передам опыт вашему отделу продаж. Сделаю из ваших менеджеров профессионалов, которые закрывают сделки на Авито.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="cases">
+  <div class="container reveal">
+    <div class="sl">Кейсы</div>
+    <h2>Цифры говорят громче слов</h2>
+    <p class="ss">Реальные результаты реальных клиентов — без воды</p>
+    <div class="cases-grid">
+      <div class="ccard">
+        <div class="cniche">Ремонт квартир · Москва</div>
+        <div class="ba-row"><span class="ba-lbl">До</span><div class="ba-track"><div class="ba-fill ba-old" style="width:10%">15 зяв.</div></div></div>
+        <div class="ba-row"><span class="ba-lbl">После</span><div class="ba-track"><div class="ba-fill ba-new" style="width:90%">145 зяв.</div></div></div>
+        <div class="cresult">Цена заявки упала с 1 200₽ до <strong>280₽</strong>. Клиент расширил штат через 3 недели. ROI — <strong>+420%</strong></div>
+      </div>
+      <div class="ccard">
+        <div class="cniche">Грузоперевозки · Москва</div>
+        <div class="ba-row"><span class="ba-lbl">До</span><div class="ba-track"><div class="ba-fill ba-old" style="width:8%">8 зяв.</div></div></div>
+        <div class="ba-row"><span class="ba-lbl">После</span><div class="ba-track"><div class="ba-fill ba-new" style="width:80%">96 зяв.</div></div></div>
+        <div class="cresult">За 2 недели вышли в <strong>Топ-3</strong> по Москве. Выручка выросла <strong>в 4 раза</strong> при тех же расходах</div>
+      </div>
+      <div class="ccard">
+        <div class="cniche">Продажа мебели · Казань</div>
+        <div class="ba-row"><span class="ba-lbl">До</span><div class="ba-track"><div class="ba-fill ba-old" style="width:12%">22 зяв.</div></div></div>
+        <div class="ba-row"><span class="ba-lbl">После</span><div class="ba-track"><div class="ba-fill ba-new" style="width:88%">187 зяв.</div></div></div>
+        <div class="cresult">Оборот вырос с 180 000₽ до <strong>840 000₽/мес</strong>. Ни одной блокировки за 6 месяцев</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cmp-bg">
+  <div class="container reveal">
+    <div class="sl">До и после</div>
+    <h2>Что меняется после работы со мной</h2>
+    <div class="cmp-wrap">
+      <div class="cmpcard">
+        <div class="cmph bad">До работы со мной</div>
+        <div class="cmprow"><span class="cmprl">Позиция в выдаче</span><span class="cmprv bad">Страница 3–5</span></div>
+        <div class="cmprow"><span class="cmprl">Заявок в месяц</span><span class="cmprv bad">8–20</span></div>
+        <div class="cmprow"><span class="cmprl">Цена заявки</span><span class="cmprv bad">900–1 500₽</span></div>
+        <div class="cmprow"><span class="cmprl">Конверсия</span><span class="cmprv bad">0.8–1.5%</span></div>
+        <div class="cmprow"><span class="cmprl">Блокировки</span><span class="cmprv bad">Постоянные</span></div>
+        <div class="cmprow"><span class="cmprl">Выручка с Авито</span><span class="cmprv bad">до 100 000₽/мес</span></div>
+      </div>
+      <div class="cmpcard">
+        <div class="cmph good">После работы со мной</div>
+        <div class="cmprow"><span class="cmprl">Позиция в выдаче</span><span class="cmprv good">Топ-3 (1-я стр.)</span></div>
+        <div class="cmprow"><span class="cmprl">Заявок в месяц</span><span class="cmprv good">80–200+</span></div>
+        <div class="cmprow"><span class="cmprl">Цена заявки</span><span class="cmprv good">200–400₽</span></div>
+        <div class="cmprow"><span class="cmprl">Конверсия</span><span class="cmprv good">4–8%</span></div>
+        <div class="cmprow"><span class="cmprl">Блокировки</span><span class="cmprv good">Ноль</span></div>
+        <div class="cmprow"><span class="cmprl">Выручка с Авито</span><span class="cmprv good">от 500 000₽/мес</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container reveal">
+    <div class="how-grid">
+      <div>
+        <div class="sl">Процесс</div>
+        <h2>Метод захвата — шаг за шагом</h2>
+        <p class="ss">Прозрачный процесс от первого звонка до стабильного потока клиентов.</p>
+      </div>
+      <div class="tl">
+        <div class="tli"><div class="tlnum">1</div><div class="tlb"><div class="tlt">Разведка</div><div class="tld">Парсим конкурентов, находим их слабые места. Формируем стратегию под вашу нишу и регион.</div></div></div>
+        <div class="tli"><div class="tlnum">2</div><div class="tlb"><div class="tlt">Стратегия захвата</div><div class="tld">Прописываем SEO-ядро, создаём продающий визуал и тексты, которые бьют точно в запрос клиента.</div></div></div>
+        <div class="tli"><div class="tlnum">3</div><div class="tlb"><div class="tlt">Массированный удар</div><div class="tld">Запускаем объявления по выверенному графику, настраиваем алгоритмы Авито на максимум показов.</div></div></div>
+        <div class="tli"><div class="tlnum">4</div><div class="tlb"><div class="tlt">Снятие сливок</div><div class="tld">Анализируем метрики, масштабируем самые дешёвые связки. Результат только растёт.</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rev-bg" id="reviews">
+  <div class="container reveal">
+    <div class="sl">Отзывы</div>
+    <h2>Говорят те, чьи продажи выросли</h2>
+    <p class="ss">Реальные люди — реальные результаты на Авито</p>
+    <div class="rev-grid">
+      <div class="rcard"><div class="rstars">★★★★★</div><div class="rtext">«Зухра — это человек-результат. За первые 2 недели заявки выросли в 5 раз. Думал, Авито не работает в моей нише — просто было не так настроено»</div><div class="rauth"><div class="rav">АМ</div><div><div class="rname">Алексей Морозов</div><div class="rniche">Натяжные потолки, Москва</div><div class="rgrowth">Продажи +380% за месяц</div></div></div></div>
+      <div class="rcard"><div class="rstars">★★★★★</div><div class="rtext">«До Зухры сливала по 40к без толку. После аудита поняла все дыры. Сейчас плачу в 3 раза меньше, заявок в 4 раза больше»</div><div class="rauth"><div class="rav">ИС</div><div><div class="rname">Ирина Соколова</div><div class="rniche">Клининг, Санкт-Петербург</div><div class="rgrowth">Стоимость заявки −67%</div></div></div></div>
+      <div class="rcard"><div class="rstars">★★★★★</div><div class="rtext">«Работаем 4 месяца. Выручка выросла с 200 до 900 тысяч только с Авито. Ни одной блокировки — это фантастика»</div><div class="rauth"><div class="rav">ДК</div><div><div class="rname">Дмитрий Козлов</div><div class="rniche">Грузоперевозки, Екатеринбург</div><div class="rgrowth">Выручка ×4.5 за 4 месяца</div></div></div></div>
+      <div class="rcard"><div class="rstars">★★★★★</div><div class="rtext">«Скептически относился к авитологам. Но Зухра разложила всё по цифрам на созвоне. Через неделю уже закрывал заявки с Авито»</div><div class="rauth"><div class="rav">РХ</div><div><div class="rname">Руслан Хасанов</div><div class="rniche">Мебель на заказ, Казань</div><div class="rgrowth">Заявок +290% за 3 недели</div></div></div></div>
+      <div class="rcard"><div class="rstars">★★★★★</div><div class="rtext">«Аккаунт блокировали трижды. Зухра восстановила и настроила так, что теперь стабильно топ-1 по ключевым запросам в городе»</div><div class="rauth"><div class="rav">НП</div><div><div class="rname">Наталья Петрова</div><div class="rniche">Юр. услуги, Новосибирск</div><div class="rgrowth">Топ-1 в нише, 0 блокировок</div></div></div></div>
+      <div class="rcard"><div class="rstars">★★★★★</div><div class="rtext">«Отдал на ведение — и забыл о проблемах. Теперь просто звонит телефон. Зухра очень вникает в нишу, понимает клиентов»</div><div class="rauth"><div class="rav">СВ</div><div><div class="rname">Сергей Власов</div><div class="rniche">Автосервис, Краснодар</div><div class="rgrowth">Записей на сервис +320%</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container reveal">
+    <div class="faq-wrap">
+      <div>
+        <div class="sl">FAQ</div>
+        <h2>Разрушаем сомнения</h2>
+        <p class="ss">Честные ответы на самые частые вопросы</p>
+      </div>
+      <div class="faq-list">
+        <div class="fitem"><div class="fq" onclick="tf(this)">Авито не работает в моей нише (B2B, премиум)<span class="fi">+</span></div><div class="fa">Авито работает везде, где есть люди с деньгами. Это топ-1 площадка коммерческого трафика в России. Если вас там нет — вы добровольно отдаёте миллионы конкурентам. Я работала с B2B, юруслугами, премиальной мебелью — везде есть результат.</div></div>
+        <div class="fitem"><div class="fq" onclick="tf(this)">Почему услуги стоят дорого?<span class="fi">+</span></div><div class="fa">Дорого — это сливать 50–100к в месяц без единой нормальной заявки. Я не беру деньги за «постинг», я даю инвестицию, которая окупается в первую неделю. Мои клиенты зарабатывают в 4–8 раз больше, чем платят мне.</div></div>
+        <div class="fitem"><div class="fq" onclick="tf(this)">Как быстро будет результат?<span class="fi">+</span></div><div class="fa">Первые заявки — в течение 3–7 дней после запуска. Стабильный поток и вывод в топ — 2–4 недели. Это не волшебство, это алгоритм, который я отточила на десятках ниш.</div></div>
+        <div class="fitem"><div class="fq" onclick="tf(this)">Не заблокируют ли мой аккаунт?<span class="fi">+</span></div><div class="fa">За всё время работы — ноль заблокированных аккаунтов по моей вине. Я работаю строго в рамках правил площадки, используя только легальные SEO-методы, без серых схем.</div></div>
+        <div class="fitem"><div class="fq" onclick="tf(this)">Вы гарантируете результат?<span class="fi">+</span></div><div class="fa">Я берусь только за проекты, где уверена в результате. Поэтому сначала делаем бесплатный аудит — и честно скажу, достижимы ли ваши цели. Без воды и обещаний ради продажи.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-bg" id="contact">
+  <div class="container reveal">
+    <div class="cta-inner">
+      <div class="slots-pill"><span class="sdot"></span>На этот месяц осталось <strong>&nbsp;1 место</strong></div>
+      <h2>Хватит спонсировать конкурентов</h2>
+      <p class="ctasub">Авито — инструмент для вашего роста. Прямо сейчас он простаивает. Я беру <strong>только 5 проектов в месяц</strong> — чтобы гарантировать результат каждому клиенту.</p>
+      <div class="form-wrap">
+        <form id="lf">
+          <div class="fg2">
+            <div class="fg"><label>Ваше имя</label><input type="text" id="fn" placeholder="Иван Иванов" required></div>
+            <div class="fg"><label>Телефон</label><input type="tel" id="fp" placeholder="+7 (___) ___-__-__" required></div>
+            <div class="fg full"><label>Ваша ниша / сфера бизнеса</label><input type="text" id="fni" placeholder="Ремонт квартир, юридические услуги, мебель..." required></div>
+            <div class="fg full"><label>Главная проблема с Авито</label><textarea id="fpr" placeholder="Мало заявок, блокировки, не знаю с чего начать..."></textarea></div>
+          </div>
+          <button type="submit" class="bsub" id="sb">ЗАБРАТЬ ПОСЛЕДНЕЕ МЕСТО →</button>
+          <p class="fnote">Нажимая кнопку, вы соглашаетесь на обработку персональных данных. Отвечаю в течение 2 часов.</p>
+        </form>
+        <div class="sbox" id="sbox">✓ Заявка получена! Зухра свяжется с вами в течение 2 часов в Telegram или по телефону.</div>
+      </div>
+      <div class="clinks">
+        <a href="tel:+79174708982" class="clink"><span class="ci">📞</span>+7 (917) 470-89-82</a>
+        <a href="https://t.me/zukhra_expert" target="_blank" class="clink"><span class="ci">✈️</span>@zukhra_expert</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Зухра Латыпова — авитолог · ИП Латыпова З.Р.</p>
+  <p style="margin-top:7px"><a href="https://t.me/zukhra_expert">Telegram</a> · <a href="tel:+79174708982">+7 (917) 470-89-82</a></p>
+</footer>
+
+<script>
+function tf(el){
+  const item=el.parentElement,isOpen=item.classList.contains('open');
+  document.querySelectorAll('.fitem').forEach(i=>i.classList.remove('open'));
+  if(!isOpen)item.classList.add('open');
+}
+const ph=document.getElementById('fp');
+ph.addEventListener('input',function(){
+  let v=this.value.replace(/\D/g,'');
+  if(v.startsWith('8'))v='7'+v.slice(1);
+  if(!v.startsWith('7')&&v.length>0)v='7'+v;
+  let f='+7';
+  if(v.length>1)f+=' ('+v.slice(1,4);
+  if(v.length>=4)f+=') '+v.slice(4,7);
+  if(v.length>=7)f+='-'+v.slice(7,9);
+  if(v.length>=9)f+='-'+v.slice(9,11);
+  this.value=f;
+});
+document.getElementById('lf').addEventListener('submit',async function(e){
+  e.preventDefault();
+  const btn=document.getElementById('sb');
+  btn.textContent='Отправляю...';btn.disabled=true;
+  const name=document.getElementById('fn').value;
+  const phone=document.getElementById('fp').value;
+  const niche=document.getElementById('fni').value;
+  const prob=document.getElementById('fpr').value;
+  const msg=`🔥 НОВАЯ ЗАЯВКА С САЙТА\n\n👤 ${name}\n📱 ${phone}\n💼 ${niche}\n❓ ${prob||'не указана'}`;
+  try{
+    await fetch(`https://api.telegram.org/bot7964423672:AAFv9Z2HhKvyqWF_BgtJ05v8m9VFNKqFHiE/sendMessage`,{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({chat_id:'@zukhra_expert',text:msg})
+    });
+  }catch(err){}
+  document.getElementById('lf').style.display='none';
+  document.getElementById('sbox').classList.add('show');
+});
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')});
+},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
